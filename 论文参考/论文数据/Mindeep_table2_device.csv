@@ -1,0 +1,17 @@
+state,channel,device,snr_dB,snr_pm_dB,vsp_pct,vsp_pm_pct,source,page
+EC,Fp1,Neuroscan,-49.80,2.08,91.78,1.43,reported,12
+EC,Fp1,Mindeep,-54.27,2.24,87.30,2.01,reported,12
+EC,Fp2,Neuroscan,-46.68,2.84,91.53,1.45,reported,12
+EC,Fp2,Mindeep,-54.51,2.21,87.10,1.70,reported,12
+EC,F7,Neuroscan,-48.16,2.16,90.96,1.59,reported,12
+EC,F7,Mindeep,-54.82,1.54,86.62,1.99,reported,12
+EC,F8,Neuroscan,-45.75,2.40,91.93,1.35,reported,12
+EC,F8,Mindeep,-53.16,2.05,85.28,2.08,reported,12
+EO,Fp1,Neuroscan,-44.54,1.95,75.34,2.69,reported,12
+EO,Fp1,Mindeep,-49.27,2.01,66.74,2.93,reported,12
+EO,Fp2,Neuroscan,-41.54,2.73,74.68,2.33,reported,12
+EO,Fp2,Mindeep,-49.77,1.84,67.95,2.81,reported,12
+EO,F7,Neuroscan,-44.14,2.21,84.39,1.52,reported,12
+EO,F7,Mindeep,-50.16,1.63,68.82,3.31,reported,12
+EO,F8,Neuroscan,-42.23,2.33,83.90,1.66,reported,12
+EO,F8,Mindeep,-47.87,2.01,67.65,2.71,reported,12

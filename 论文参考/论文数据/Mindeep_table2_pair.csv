@@ -1,0 +1,9 @@
+state,channel,coef,coef_pm,lag_ms,lag_pm_ms,source,page
+EC,Fp1,0.73,0.02,1.18,0.15,reported,12
+EC,Fp2,0.73,0.02,1.14,0.14,reported,12
+EC,F7,0.75,0.02,1.12,0.14,reported,12
+EC,F8,0.75,0.02,1.02,0.12,reported,12
+EO,Fp1,0.71,0.02,0.88,0.13,reported,12
+EO,Fp2,0.71,0.02,0.79,0.11,reported,12
+EO,F7,0.71,0.02,0.97,0.12,reported,12
+EO,F8,0.71,0.02,1.18,0.10,reported,12

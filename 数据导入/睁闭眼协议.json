@@ -1,0 +1,12 @@
+{
+  "segment_seconds": 60,
+  "conditions": [
+    "闭眼",
+    "睁眼",
+    "闭眼",
+    "睁眼",
+    "闭眼",
+    "睁眼"
+  ],
+  "offset_seconds": 0
+}

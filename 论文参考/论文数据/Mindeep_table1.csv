@@ -1,0 +1,10 @@
+wave,amplitude_mV,r10_Hz,r20_Hz,r30_Hz,source,page
+sine,20,0.999,0.994,0.988,reported,9
+sine,50,0.999,0.994,0.993,reported,9
+sine,100,0.999,0.997,0.993,reported,9
+square,20,0.988,0.969,0.944,reported,9
+square,50,0.991,0.973,0.958,reported,9
+square,100,0.988,0.975,0.957,reported,9
+triangle,20,0.999,0.995,0.985,reported,9
+triangle,50,0.999,0.995,0.987,reported,9
+triangle,100,0.999,0.995,0.990,reported,9

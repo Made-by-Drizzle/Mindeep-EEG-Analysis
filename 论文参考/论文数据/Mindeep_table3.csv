@@ -1,0 +1,5 @@
+task_ms,device,precision_pct,recall_pct,f1_pct,accuracy_pct,source,page
+250,Neuroscan,69.95,69.65,69.80,70.19,reported,15
+250,Mindeep,72.26,67.56,69.83,71.12,reported,15
+125,Neuroscan,73.99,68.26,71.01,72.80,reported,15
+125,Mindeep,77.23,68.48,72.59,74.76,reported,15

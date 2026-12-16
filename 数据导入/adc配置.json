@@ -1,0 +1,7 @@
+{
+  "encoding": "signed_scaled_i16",
+  "sample_rate_hz": 500,
+  "adc_ref_uv": 900000,
+  "adc_offset_raw": 8192,
+  "ks1092_gain": 360
+}
